@@ -1,0 +1,122 @@
+[
+  {
+    "toyId": 21,
+    "toyName": "Space Explorer Rocket",
+    "sellerName": "Galaxy Toys",
+    "sellerEmail": "info@galaxytoys.com",
+    "price": 44.99,
+    "rating": 4.6,
+    "availableQuantity": 40,
+    "description": "Blast off into adventure with this detailed space rocket playset.",
+    "pictureURL": "https://i.postimg.cc/3JZyYvYy/space-rocket.png",
+    "subCategory": "Vehicles"
+  },
+  {
+    "toyId": 22,
+    "toyName": "Farm Animal Puzzle",
+    "sellerName": "Puzzle Barn",
+    "sellerEmail": "hello@puzzlebarn.com",
+    "price": 16.99,
+    "rating": 4.3,
+    "availableQuantity": 65,
+    "description": "Match the animals to their homes in this fun farm-themed puzzle.",
+    "pictureURL": "https://i.postimg.cc/4yYJ7g6Z/farm-puzzle.png",
+    "subCategory": "Puzzles"
+  },
+  {
+    "toyId": 23,
+    "toyName": "Robot Builder Kit",
+    "sellerName": "Tech Tots",
+    "sellerEmail": "support@techtots.com",
+    "price": 38.50,
+    "rating": 4.7,
+    "availableQuantity": 30,
+    "description": "Build and program your own robot with this STEM-friendly kit.",
+    "pictureURL": "https://i.postimg.cc/2yYvJZzF/robot-kit.png",
+    "subCategory": "Educational"
+  },
+  {
+    "toyId": 24,
+    "toyName": "Pirate Ship Adventure",
+    "sellerName": "Treasure Toys",
+    "sellerEmail": "contact@treasuretoys.com",
+    "price": 42.99,
+    "rating": 4.5,
+    "availableQuantity": 50,
+    "description": "Sail the high seas with this detailed pirate ship and crew.",
+    "pictureURL": "https://i.postimg.cc/3RZyYvYy/pirate-ship.png",
+    "subCategory": "Role Play"
+  },
+  {
+    "toyId": 25,
+    "toyName": "Coloring Book Combo",
+    "sellerName": "Creative Minds",
+    "sellerEmail": "info@creativeminds.com",
+    "price": 12.99,
+    "rating": 4.2,
+    "availableQuantity": 100,
+    "description": "A set of themed coloring books with crayons and stickers.",
+    "pictureURL": "https://i.postimg.cc/8PqYgKZy/coloring-book.png",
+    "subCategory": "Art Supplies"
+  },
+  {
+    "toyId": 26,
+    "toyName": "Mini Basketball Hoop",
+    "sellerName": "Sporty Kids",
+    "sellerEmail": "sales@sportykids.com",
+    "price": 25.99,
+    "rating": 4.4,
+    "availableQuantity": 70,
+    "description": "Practice your shots with this indoor mini basketball hoop.",
+    "pictureURL": "https://i.postimg.cc/3x3QzSGq/basketball-hoop.png",
+    "subCategory": "Sports"
+  },
+  {
+    "toyId": 27,
+    "toyName": "Fairy Garden Set",
+    "sellerName": "Magic Bloom",
+    "sellerEmail": "hello@magicbloom.com",
+    "price": 29.99,
+    "rating": 4.5,
+    "availableQuantity": 45,
+    "description": "Create a magical garden with fairies, flowers, and lights.",
+    "pictureURL": "https://i.postimg.cc/4NfYJ7g6Z/fairy-garden.png",
+    "subCategory": "Fantasy"
+  },
+  {
+    "toyId": 28,
+    "toyName": "Alphabet Flash Cards",
+    "sellerName": "Learn & Play",
+    "sellerEmail": "info@learnplay.com",
+    "price": 10.99,
+    "rating": 4.3,
+    "availableQuantity": 90,
+    "description": "Bright and engaging flash cards to teach the alphabet.",
+    "pictureURL": "https://i.postimg.cc/2yYvJZzF/flash-cards.png",
+    "subCategory": "Educational"
+  },
+  {
+    "toyId": 29,
+    "toyName": "Toy Doctor Kit",
+    "sellerName": "Little Healers",
+    "sellerEmail": "support@littlehealers.com",
+    "price": 22.99,
+    "rating": 4.6,
+    "availableQuantity": 55,
+    "description": "Pretend to be a doctor with this complete medical playset.",
+    "pictureURL": "https://i.postimg.cc/3JZyYvYy/doctor-kit.png",
+    "subCategory": "Role Play"
+  },
+  {
+    "toyId": 30,
+    "toyName": "Safari Jeep & Animals",
+    "sellerName": "Adventure Zone",
+    "sellerEmail": "contact@adventurezone.com",
+    "price": 34.99,
+    "rating": 4.4,
+    "availableQuantity": 60,
+    "description": "Explore the wild with this safari jeep and animal figures.",
+    "pictureURL": "https://i.postimg.cc/8PqYgKZy/safari-jeep.png",
+    "subCategory": "Vehicles"
+  }
+]
